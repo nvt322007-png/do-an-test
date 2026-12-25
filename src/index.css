@@ -1,0 +1,24 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkingsystemFont, "Segoe UI", sans-serif;
+  color: #eaf2ff;
+  background: #07111f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --primary: #3b82f6;
+  --primary-strong: #60a5fa;
+  --primary-soft: #14263d;
+  --surface: #0d1b2e;
+  --surface-raised: #11243a;
+  --page: #07111f;
+  --page-deep: #050e1a;
+  --border: #1a3048;
+  --border-strong: #254560;
+  --text: #eaf2ff;
+  --muted: #91a4bb;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
